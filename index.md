@@ -5,7 +5,7 @@ title: Home
 
 # Sean McCraney
 
-**CBRNE AI Safety | Security Research | Red Teaming**
+**CBRNE AI Safety · Security Research · Red Teaming**
 
 I am a U.S. Navy Explosive Ordnance
 Disposal (EOD) Technician veteran with over a decade of
