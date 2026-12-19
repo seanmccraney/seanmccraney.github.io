@@ -182,3 +182,8 @@ pre, code {
     grid-template-columns: 1fr;
   }
 }
+
+.project-list {
+  display: grid;
+  gap: 20px;
+}
