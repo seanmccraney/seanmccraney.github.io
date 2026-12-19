@@ -17,3 +17,15 @@ Intelligence.
 My professional interests center on applying
 operational expertise to AI safety, security,
 and misuse prevention.
+
+## Technical Focus
+
+- AI red teaming and adversarial model evaluation
+- LLM safety testing and evaluation frameworks
+- CBRNE threat modeling and operational risk assessment
+- AI safeguards and defensive security controls
+- Prompt injection and RAG security
+- Evaluation scoring, benchmarking, and quality assurance
+- Python, SQL, and Git
+- Local LLM deployment and inference using Ollama
+- Machine learning and artificial intelligence
