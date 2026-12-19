@@ -1,0 +1,9 @@
+title: Sean McCraney
+description: CBRNE AI Safety, Security and Research
+
+url: "https://seanmccraney.github.io"
+baseurl: ""
+
+theme: minima
+
+markdown: kramdown
