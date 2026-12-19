@@ -3,31 +3,53 @@ layout: home
 title: Home
 ---
 
-# Sean McCraney
+<section class="research-hero">
+  <p class="research-label">
+    CBRNE · AI SAFETY · SECURITY
+  </p>
 
-**CBRNE AI Safety · Security Research · Red Teaming**
+  <h1>Sean McCraney</h1>
 
-I am a U.S. Navy Explosive Ordnance
-Disposal (EOD) Technician veteran with over a decade of
-operational experience, working at the intersection
-of CBRNE risk, artificial intelligence, and security.
+  <h2>Bridging operational CBRNE expertise
+    and AI security research.</h2>
 
-My research focuses on applying operational subject
-matter expertise to AI misuse prevention, adversarial
-evaluation, and the development of effective safeguards.
+  <p>
+    My background includes over a decade of U.S. Navy
+    Explosive Ordnance Disposal experience. I currently
+    work in CBRNE AI red teaming and pursue independent
+    research in AI misuse prevention, adversarial
+    evaluation, and safeguards.
+  </p>
+</section>
 
-## Research Interests
+<section class="research-section">
+  <h2>Featured Research</h2>
 
-- CBRNE AI safety and misuse prevention
-- Frontier model evaluation
-- AI red teaming and safeguards
-- Safety-critical AI systems
-- Threat modeling and risk assessment
-- AI evaluation quality assurance
+  <div class="research-card">
+    <span class="project-status">In Development</span>
+    <h3>ERG-Sec</h3>
 
-## Current Research
+    <p>
+      Evaluating information integrity and layered
+      defenses in safety-critical retrieval-augmented
+      AI systems.
+    </p>
 
-**ERG-Sec — In Development**
+    <a href="{{ '/research/' | relative_url }}">
+      Research overview →
+    </a>
+  </div>
+</section>
 
-Evaluating information integrity and layered security
-controls in safety-critical retrieval-augmented AI systems.
+<section class="research-section">
+  <h2>Research Interests</h2>
+
+  <ul class="research-grid">
+    <li>CBRNE AI safety</li>
+    <li>Adversarial evaluation</li>
+    <li>AI safeguards</li>
+    <li>Threat modeling</li>
+    <li>Safety-critical AI systems</li>
+    <li>Evaluation quality assurance</li>
+  </ul>
+</section>
