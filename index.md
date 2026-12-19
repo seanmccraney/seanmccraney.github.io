@@ -43,13 +43,12 @@ title: Home
 
 <section class="research-section">
   <h2>Research Interests</h2>
-
   <ul class="research-grid">
-    <li>CBRNE AI safety</li>
-    <li>Adversarial evaluation</li>
-    <li>AI safeguards</li>
-    <li>Threat modeling</li>
-    <li>Safety-critical AI systems</li>
+    <li>CBRNE AI red teaming</li>
+    <li>Adversarial model evaluation</li>
+    <li>AI misuse prevention and safeguards</li>
+    <li>Threat modeling and risk assessment</li>
+    <li>Safety-critical AI security</li>
     <li>Evaluation quality assurance</li>
   </ul>
 </section>

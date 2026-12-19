@@ -9,12 +9,13 @@ of operational CBRNE expertise and AI security.
 
 ## Research Areas
 
-- CBRNE AI misuse prevention
-- Adversarial model evaluation
-- AI safeguards and assurance
-- Threat modeling and operational feasibility
-- Security of safety-critical AI systems
+- CBRNE AI red teaming and adversarial evaluation
+- AI misuse prevention and safeguard effectiveness
+- Frontier model safety and security
+- Operationally informed threat modeling
+- Prompt injection and safety-critical RAG security
 - Evaluation methodology and quality assurance
+- AI risk assessment and assurance
 
 ## Ongoing Research
 
