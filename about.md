@@ -23,9 +23,15 @@ and misuse prevention.
 - AI red teaming and adversarial model evaluation
 - LLM safety testing and evaluation frameworks
 - CBRNE threat modeling and operational risk assessment
-- AI safeguards and defensive security controls
+- AI safeguards and misuse prevention
+- AI-enabled biosecurity risks
 - Prompt injection and RAG security
 - Evaluation scoring, benchmarking, and quality assurance
 - Python, SQL, and Git
 - Local LLM deployment and inference using Ollama
 - Machine learning and artificial intelligence
+
+## Professional Profiles
+
+- [GitHub](https://github.com/seanmccraney)
+- [LinkedIn](https://www.linkedin.com/in/seanmccraney)
