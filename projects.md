@@ -46,14 +46,6 @@ permalink: /projects/
   </div>
 
   <div class="research-card">
-    <h3>CBRNE-Eval</h3>
-    <p>
-      Research prototype focused on domain-specific
-      AI safety evaluation methodologies.
-    </p>
-  </div>
-
-  <div class="research-card">
     <h3>Isotope Decay Explorer</h3>
     <p>
       Python scientific computing utility for radioactive
