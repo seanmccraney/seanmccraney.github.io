@@ -34,12 +34,15 @@ permalink: /projects/
     </a>
   </div>
 
-  <div class="research-card">
+   <div class="research-card">
     <h3>LLM Safety Evaluation Toolkit</h3>
     <p>
-      Independent tooling for structured and repeatable
-      language model safety evaluations.
+      Python-based framework for structured, explainable,
+      and repeatable language model safety evaluations.
     </p>
+    <a href="https://github.com/seanmccraney/llm-safety-evaluation-toolkit">
+      GitHub repository →
+    </a>
   </div>
 
   <div class="research-card">
